@@ -1,131 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Huawei Cloud Lab: Deploying an Enterprise Web</title>
-  <style>
-    :root {
-      --primary: #c7000b;
-      --text: #1f2937;
-      --muted: #6b7280;
-      --bg-code: #f3f4f6;
-      --border: #e5e7eb;
-    }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      color: var(--text);
-      line-height: 1.6;
-      max-width: 850px;
-      margin: 0 auto;
-      padding: 40px 30px;
-    }
-    header {
-      border-bottom: 3px solid var(--primary);
-      padding-bottom: 16px;
-      margin-bottom: 28px;
-    }
-    h1 {
-      margin: 0 0 8px 0;
-      font-size: 26px;
-      color: #111827;
-    }
-    .meta {
-      font-size: 14px;
-      color: var(--muted);
-    }
-    h2 {
-      font-size: 20px;
-      color: #111827;
-      margin-top: 32px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 6px;
-    }
-    h3 {
-      font-size: 16px;
-      color: #374151;
-      margin-top: 20px;
-      margin-bottom: 8px;
-    }
-    p, li {
-      font-size: 14px;
-    }
-    ul, ol {
-      padding-left: 22px;
-    }
-    code {
-      font-family: Consolas, Monaco, "Courier New", monospace;
-      background: var(--bg-code);
-      padding: 2px 5px;
-      border-radius: 4px;
-      font-size: 13px;
-    }
-    pre {
-      background: #1e293b;
-      color: #f8fafc;
-      padding: 12px 16px;
-      border-radius: 6px;
-      overflow-x: auto;
-      font-size: 13px;
-      line-height: 1.45;
-    }
-    pre code {
-      background: transparent;
-      padding: 0;
-      color: inherit;
-    }
-    .note {
-      background: #fef2f2;
-      border-left: 4px solid var(--primary);
-      padding: 10px 14px;
-      font-size: 13px;
-      margin: 14px 0;
-      border-radius: 0 4px 4px 0;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 14px 0;
-      font-size: 14px;
-    }
-    th, td {
-      border: 1px solid var(--border);
-      padding: 8px 12px;
-      text-align: left;
-    }
-    th {
-      background: #f9fafb;
-      font-weight: 600;
-    }
-    @media print {
-      body {
-        padding: 0;
-        max-width: 100%;
-      }
-      pre {
-        background: #f3f4f6 !important;
-        color: #111827 !important;
-        border: 1px solid #d1d5db;
-      }
-      h2 {
-        page-break-after: avoid;
-      }
-      pre, table, .note {
-        page-break-inside: avoid;
-      }
-    }
-  </style>
-</head>
-<body>
+# Huawei Cloud Lab: Deploying an Enterprise Web
 
-  <header>
-    <h1>Huawei Cloud Lab: Deploying an Enterprise Web</h1>
-    <div class="meta">
-      <strong>Region:</strong> AP-Singapore &nbsp;|&nbsp;
-      <strong>Difficulty:</strong> Beginner &nbsp;|&nbsp;
-      <strong>Duration:</strong> ~1.5 Hours
-    </div>
-  </header>
+**Region:** AP-Singapore | **Difficulty:** Beginner | **Duration:** ~1.5 Hours
 
   <h2>1. Overview</h2>
   <p>This lab demonstrates how to deploy a scalable, highly available enterprise WordPress website on Huawei Cloud meeting two core architectural requirements:</p>
@@ -145,7 +20,6 @@
     <li><strong>Image Management Service (IMS)</strong> – Custom system disk image creation</li>
     <li><strong>Auto Scaling (AS)</strong> – Dynamic scaling of backend web servers</li>
   </ul>
-
   <h2>2. Prerequisites</h2>
   <ol>
     <li>Click <strong>Exercise Interface</strong> in the lab portal.</li>
@@ -334,6 +208,3 @@ systemctl status php-fpm</code></pre>
     <li><strong>Alarm Management &gt; Alarm Records:</strong> Track and troubleshoot triggered service alarms.</li>
     <li><strong>Server Monitoring &gt; Elastic Cloud Server:</strong> Inspect detailed CPU, memory, and network metrics for individual ECS instances.</li>
   </ul>
-
-</body>
-</html>
